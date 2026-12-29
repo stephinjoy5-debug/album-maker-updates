@@ -1,8 +1,8 @@
 {
- "version": "0.6.0",
- "file": "album-0.6.0.asar",
- "sha256": "7a29b1618e26fc97a727cafaab2cae950e2e2a44247b0c0f0b50449384220d32",
- "size": 29583675,
+ "version": "0.6.1",
+ "file": "album-0.6.1.asar",
+ "sha256": "f7e95d02e5f58c965822f50d88a48edbe3765d950abc701788b10cfb206aa211",
+ "size": 29584442,
  "electron": 45,
- "notes": "Auto Build: choose how many photos go on a leaf separately for single, couple, group and other photos. The app sees which is which. Right-click a photo in the list to correct it. The photo list can show only singles, couples or groups."
+ "notes": "Culling: the Auto Cull menu opens as soon as you give the photos. Choose and press Start Cull; it is done by itself when the photos are ready."
 }
