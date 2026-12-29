@@ -1,8 +1,8 @@
 {
- "version": "2.6.0",
- "file": "album-2.6.0.asar",
- "sha256": "5bff5d64a909614e0055b0258696a09fc29f67253277e5bf2cfa408afd2d986e",
- "size": 29778870,
+ "version": "2.6.1",
+ "file": "album-2.6.1.asar",
+ "sha256": "a871560a24217ee9c82a76920a2fa83ab264a62ff42526c6eb07055c187b3a96",
+ "size": 29780011,
  "electron": 45,
- "notes": "Icon Cull: Groom single, Bride single, Family, Group and Couple folders in their place in time. Duplicates and Similar photos show inside a folder only"
+ "notes": "Option: every drag adds to the selection, so all selected photos go on the leaf. One photo fills the whole leaf"
 }
