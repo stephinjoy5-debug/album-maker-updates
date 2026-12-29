@@ -1,8 +1,8 @@
 {
- "version": "3.7.0",
- "file": "album-3.7.0.asar",
- "sha256": "4a3a50671d5f35f33b324fc10632cf453f712b7b86c4d371881237d033b946ed",
- "size": 29861686,
+ "version": "3.8.0",
+ "file": "album-3.8.0.asar",
+ "sha256": "773a10fbf717cc2c2931c2dae3ee82a991b4594e6146338dcb610be5f9ee9afe",
+ "size": 29920362,
  "electron": 45,
- "notes": "Smart Timeline: opens first in Culling. All photos in time order; click between two of them and everything before it goes into a folder at the right."
+ "notes": "New in Culling: 2026. Folders by function, the bride, groom and close family in front, blurred, closed-eye and repeated photos set aside first, then only Keep or Reject."
 }
