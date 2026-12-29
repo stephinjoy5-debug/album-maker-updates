@@ -1,8 +1,8 @@
 {
- "version": "0.9.4",
- "file": "album-0.9.4.asar",
- "sha256": "4e99cf26bafc7068a073009b225c62d45468cc98f19c3f6ae24cbd07044b9e8e",
- "size": 29603559,
+ "version": "0.10.0",
+ "file": "album-0.10.0.asar",
+ "sha256": "93f7c592bd8a31a6a01d4b99d61d715288e123207c8b5e6b3e8c407cbef196ea",
+ "size": 29609987,
  "electron": 45,
- "notes": "Culling opens in Smart Cull with both sliders at 50%; choosing another main photo keeps the stack in its place"
+ "notes": "Best Cull: all photos on the left (red = rejected), a large Preview on the right, pick the one to keep"
 }
