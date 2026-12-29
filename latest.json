@@ -1,8 +1,8 @@
 {
- "version": "0.9.1",
- "file": "album-0.9.1.asar",
- "sha256": "e1afa1abb6f37951e650e825c8138a4a2ac2c5e87c1a253441c622dc1c09ddc7",
- "size": 29598885,
+ "version": "0.9.2",
+ "file": "album-0.9.2.asar",
+ "sha256": "d75267adc288df665eef2ab03ca895ed65dfa0e8f24cd1055e670c4db4ab26e5",
+ "size": 29600776,
  "electron": 45,
- "notes": "Total, Selected, Rejected and After culling numbers at the top of Culling"
+ "notes": "Every rejected duplicate has its match on the Selected side, a full-length shot always stays, right-click to Reject or Unreject"
 }
