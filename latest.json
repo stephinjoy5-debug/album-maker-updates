@@ -1,8 +1,8 @@
 {
- "version": "2.5.0",
- "file": "album-2.5.0.asar",
- "sha256": "9fc3155a8b48546c4cdb1cb5ad9870d581c6c26506c8cb9152661a57ad621293",
- "size": 29777888,
+ "version": "2.6.0",
+ "file": "album-2.6.0.asar",
+ "sha256": "5bff5d64a909614e0055b0258696a09fc29f67253277e5bf2cfa408afd2d986e",
+ "size": 29778870,
  "electron": 45,
- "notes": "Option: select photos and press Enter, they go on one leaf. Zoom for photos and leaves"
+ "notes": "Icon Cull: Groom single, Bride single, Family, Group and Couple folders in their place in time. Duplicates and Similar photos show inside a folder only"
 }
