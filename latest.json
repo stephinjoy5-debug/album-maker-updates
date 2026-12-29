@@ -1,8 +1,8 @@
 {
- "version": "2.3.0",
- "file": "album-2.3.0.asar",
- "sha256": "99cec2077b05eb63dcb49792ab4e53f5e6fd903543a44aa281f99af7822a07fa",
- "size": 29771152,
+ "version": "2.4.0",
+ "file": "album-2.4.0.asar",
+ "sha256": "effa8573ec79cbc30fddb8a5a662d8a07dceaac7948c0a4b94854fec1d067998",
+ "size": 29771462,
  "electron": 45,
- "notes": "Icon Cull: folders follow the functions of the day in order. What is not recognised goes to Others in its own place"
+ "notes": "Option: the leaves appear on the right as soon as you choose a number"
 }
