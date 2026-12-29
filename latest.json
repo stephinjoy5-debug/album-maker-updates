@@ -1,8 +1,8 @@
 {
- "version": "0.9.0",
- "file": "album-0.9.0.asar",
- "sha256": "ff2b3a89362370991cf8e2251a070dca0a3f95796892f3a87b9c85e991764300",
- "size": 29597957,
+ "version": "0.9.1",
+ "file": "album-0.9.1.asar",
+ "sha256": "e1afa1abb6f37951e650e825c8138a4a2ac2c5e87c1a253441c622dc1c09ddc7",
+ "size": 29598885,
  "electron": 45,
- "notes": "Smart Cull with Selected and Rejected sides, Duplicates and Similar photos sliders; Auto Build shows both ways together; Cancel keeps the photos read so far"
+ "notes": "Total, Selected, Rejected and After culling numbers at the top of Culling"
 }
