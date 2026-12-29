@@ -1,8 +1,8 @@
 {
- "version": "2.8.0",
- "file": "album-2.8.0.asar",
- "sha256": "ca81856dafa8ad9f13281c24d4cd0421be4159800d98d7d0bfb9ab0fda4f0f10",
- "size": 29804681,
+ "version": "2.9.0",
+ "file": "album-2.9.0.asar",
+ "sha256": "54eb247e5bff072dbe699b58ed8117acc2e9ec53f40290663cc29f592252390b",
+ "size": 29820445,
  "electron": 45,
- "notes": "Icon Cull: one panel with all photos, similar ones in one stack, other people kept apart by their faces. Drag photos onto a stack or off it. Sample: your test photos open with one click."
+ "notes": "Culling: folders are Series 1, 2, 3; drag along them to make one folder; drag the line up to see their photos; Back to all photos. Album: the wheel shows the next large photo, S selects, Enter puts them on a leaf. Shortcuts: set your own keys."
 }
