@@ -1,8 +1,8 @@
 {
- "version": "2.6.2",
- "file": "album-2.6.2.asar",
- "sha256": "cc1c5f0f3127674da455574848e55afa4077037d2e1845c63b18a2fcb30c7d60",
- "size": 29780388,
+ "version": "2.7.0",
+ "file": "album-2.7.0.asar",
+ "sha256": "6f2ee870134ca143927b8db24667a3485eb8846d94a2246b79fafc9399f3c38a",
+ "size": 29781857,
  "electron": 45,
- "notes": "Option: the zoom for photos sits on the photo panel"
+ "notes": "Option: Undo and Reset buttons"
 }
