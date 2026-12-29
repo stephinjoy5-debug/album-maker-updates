@@ -1,8 +1,8 @@
 {
- "version": "0.6.1",
- "file": "album-0.6.1.asar",
- "sha256": "f7e95d02e5f58c965822f50d88a48edbe3765d950abc701788b10cfb206aa211",
- "size": 29584442,
+ "version": "0.7.0",
+ "file": "album-0.7.0.asar",
+ "sha256": "5a8125600ddce24b1ccd8d30635baf2b7b8be20477109defc3ee3b747dd2446f",
+ "size": 29585208,
  "electron": 45,
- "notes": "Culling: the Auto Cull menu opens as soon as you give the photos. Choose and press Start Cull; it is done by itself when the photos are ready."
+ "notes": "Culling: the Auto Cull sliders are on the right, beside the photos. Drag them and the selection changes at once."
 }
