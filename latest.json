@@ -1,8 +1,8 @@
 {
- "version": "3.2.0",
- "file": "album-3.2.0.asar",
- "sha256": "cb742ce18c68dd9eac75f939c31f2548367ab7a2c89cd0957ddcc54ac1cf3016",
- "size": 29837065,
+ "version": "3.3.0",
+ "file": "album-3.3.0.asar",
+ "sha256": "59bfcff02b26c55829b4e50b5d04ff61e4ce79486af375acd53829f6120b2e8f",
+ "size": 29843877,
  "electron": 45,
- "notes": "Culling: the photo you select stands large at the right. Click a spot on it to see it in actual size and check the sharpness."
+ "notes": "Smart Folder: opens first in Culling. Every folder has its own slider that opens it into more folders; arrow keys go from folder to folder; only the photos of that folder show."
 }
