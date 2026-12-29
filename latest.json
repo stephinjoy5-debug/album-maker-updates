@@ -1,8 +1,8 @@
 {
- "version": "0.4.2",
- "file": "album-0.4.2.asar",
- "sha256": "5ee42ad8d297a879f4950f61361475739a5db24fdb1c8f1b7f63b2497195986c",
- "size": 17059483,
+ "version": "0.5.0",
+ "file": "album-0.5.0.asar",
+ "sha256": "c134f9292266bf7fe59f6f7b568a9efb424db24ef07252ce2538b67eb0121bcd",
+ "size": 24974399,
  "electron": 45,
- "notes": "The Update button turns yellow when a new version is out, and green when you have the latest one. The app also looks for updates while it is open."
+ "notes": "Album: a timeline of waiting photos. Click between two photos and the ones before it go on a leaf. A photo you take off a leaf comes back to the timeline.\nCulling: Auto Cull finds blurry photos, closed eyes and duplicates, and picks the best ones. Compare similar shots side by side, face close-ups, zoom, colour labels, undo and RAW files."
 }
