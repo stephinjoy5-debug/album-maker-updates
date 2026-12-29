@@ -1,8 +1,8 @@
 {
- "version": "0.4.1",
- "file": "album-0.4.1.asar",
- "sha256": "7317d31fa17eae2409e6f52a1376941d08f72e520a166208709623d72f8061b5",
- "size": 17058418,
+ "version": "0.4.2",
+ "file": "album-0.4.2.asar",
+ "sha256": "5ee42ad8d297a879f4950f61361475739a5db24fdb1c8f1b7f63b2497195986c",
+ "size": 17059483,
  "electron": 45,
- "notes": "The version number is shown above the Update button."
+ "notes": "The Update button turns yellow when a new version is out, and green when you have the latest one. The app also looks for updates while it is open."
 }
