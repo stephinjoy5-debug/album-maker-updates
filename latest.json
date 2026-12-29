@@ -1,8 +1,8 @@
 {
- "version": "3.5.0",
- "file": "album-3.5.0.asar",
- "sha256": "1e19c8a758ca0d0ac7c602aea3efd5c46128be20b8ae87bee32a6ccde3dd8679",
- "size": 29852998,
+ "version": "3.6.0",
+ "file": "album-3.6.0.asar",
+ "sha256": "7da5cc81334d23a378d5321e1819fd9281db0924e5cb0681e0d7ee4d67f246fb",
+ "size": 29856726,
  "electron": 45,
- "notes": "Smart Folder: only folders and photos side by side. The whole photo and, below it, the spot you click in actual size stand in the panel at the right."
+ "notes": "Smart Folder: begins with one slider in the middle, how many folders, then OK. The spot you click stays the same for the next photos. No scrolling inside a folder."
 }
