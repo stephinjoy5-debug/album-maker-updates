@@ -1,8 +1,8 @@
 {
- "version": "3.0.0",
- "file": "album-3.0.0.asar",
- "sha256": "da9ed5aa4b31141f6d9243847969a62d4d4ea6cf6de2dc5d227c64f8164359ea",
- "size": 29826662,
+ "version": "3.1.0",
+ "file": "album-3.1.0.asar",
+ "sha256": "e5ee3941cc8ae6d3c1e76e401d24a8fef709c8113344b3e47ed0eea29a6b691d",
+ "size": 29832439,
  "electron": 45,
- "notes": "Album opens at once with two tabs: Import and Album Making. In Import, photos you put on a leaf are hidden (All photos, Hidden photos below), and you can drag photos straight onto the album."
+ "notes": "Culling: a Folders slider makes fewer or more folders. The small photos of a stack are now to the right of the main photo."
 }
