@@ -1,8 +1,8 @@
 {
- "version": "0.10.1",
- "file": "album-0.10.1.asar",
- "sha256": "4562da5a586b0257e3c891d0baf55e63d84a0caa18b625a0a30e54145b30ed64",
- "size": 29614204,
+ "version": "2.0.0",
+ "file": "album-2.0.0.asar",
+ "sha256": "fe5ea95fc3f273ac385aa6b2a371bfa0fa4afcdf418923c0b8226b31f7466261",
+ "size": 29753350,
  "electron": 45,
- "notes": "One click on a small similar photo selects it (green). Drag the line between the two sides, change photo size, fold the options panel"
+ "notes": "Icon Cull: folders of the day along the bottom (Home, Groom, Family, Function, Group, Couple, Cake cutting and more), each with its own Duplicates and Similar photos"
 }
