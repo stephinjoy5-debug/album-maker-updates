@@ -1,8 +1,8 @@
 {
- "version": "3.3.0",
- "file": "album-3.3.0.asar",
- "sha256": "59bfcff02b26c55829b4e50b5d04ff61e4ce79486af375acd53829f6120b2e8f",
- "size": 29843877,
+ "version": "3.4.0",
+ "file": "album-3.4.0.asar",
+ "sha256": "62973b6662962aca1402ee022deb25267f8b8ec9f9fa0092e6238dc5fa450ab3",
+ "size": 29847384,
  "electron": 45,
- "notes": "Smart Folder: opens first in Culling. Every folder has its own slider that opens it into more folders; arrow keys go from folder to folder; only the photos of that folder show."
+ "notes": "Smart Folder: the folders stand on the left, the photos of the open folder on the right. Drag the line between them for more room. Arrow keys go through the folders."
 }
