@@ -1,8 +1,8 @@
 {
- "version": "2.9.1",
- "file": "album-2.9.1.asar",
- "sha256": "fc7e7e1a31fd4113864adc96ffb4ed4b2f059f105bc6bc6a7474a77d142cb981",
- "size": 29821771,
+ "version": "3.0.0",
+ "file": "album-3.0.0.asar",
+ "sha256": "da9ed5aa4b31141f6d9243847969a62d4d4ea6cf6de2dc5d227c64f8164359ea",
+ "size": 29826662,
  "electron": 45,
- "notes": "Culling: every Series shows from when to when it was taken."
+ "notes": "Album opens at once with two tabs: Import and Album Making. In Import, photos you put on a leaf are hidden (All photos, Hidden photos below), and you can drag photos straight onto the album."
 }
