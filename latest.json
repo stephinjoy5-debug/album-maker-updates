@@ -1,8 +1,8 @@
 {
- "version": "2.1.0",
- "file": "album-2.1.0.asar",
- "sha256": "9350abcdfe69eac53352acca7432b77e179c2956787151e732cfe39c4953692b",
- "size": 29766535,
+ "version": "2.2.0",
+ "file": "album-2.2.0.asar",
+ "sha256": "17ea84689f6009ad04e9115632f1d3f3a8e93657da198d822ae6495d2aa6b285",
+ "size": 29769267,
  "electron": 45,
- "notes": "Album has a new way: Option (drag over photos to make stacks, choose how many go on a leaf). Culling opens in Icon Cull"
+ "notes": "Option: drag selects, right-click gives the number for a leaf. First numbers: single and couple 2, group 5 to 8 in Auto Build"
 }
