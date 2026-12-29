@@ -1,8 +1,8 @@
 {
- "version": "3.8.0",
- "file": "album-3.8.0.asar",
- "sha256": "773a10fbf717cc2c2931c2dae3ee82a991b4594e6146338dcb610be5f9ee9afe",
- "size": 29920362,
+ "version": "3.8.1",
+ "file": "album-3.8.1.asar",
+ "sha256": "bac21f8e72c1b0f2e48a3352c944742784d03ecf5b62fb1eea5d4fc2b1c10a02",
+ "size": 29920448,
  "electron": 45,
- "notes": "New in Culling: 2026. Folders by function, the bride, groom and close family in front, blurred, closed-eye and repeated photos set aside first, then only Keep or Reject."
+ "notes": "2026 opens first in Culling, similar photos start at 75%. Make album opens Import first."
 }
