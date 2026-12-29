@@ -1,8 +1,8 @@
 {
- "version": "2.2.0",
- "file": "album-2.2.0.asar",
- "sha256": "17ea84689f6009ad04e9115632f1d3f3a8e93657da198d822ae6495d2aa6b285",
- "size": 29769267,
+ "version": "2.3.0",
+ "file": "album-2.3.0.asar",
+ "sha256": "99cec2077b05eb63dcb49792ab4e53f5e6fd903543a44aa281f99af7822a07fa",
+ "size": 29771152,
  "electron": 45,
- "notes": "Option: drag selects, right-click gives the number for a leaf. First numbers: single and couple 2, group 5 to 8 in Auto Build"
+ "notes": "Icon Cull: folders follow the functions of the day in order. What is not recognised goes to Others in its own place"
 }
