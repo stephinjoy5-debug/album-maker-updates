@@ -1,8 +1,8 @@
 {
- "version": "2.0.0",
- "file": "album-2.0.0.asar",
- "sha256": "fe5ea95fc3f273ac385aa6b2a371bfa0fa4afcdf418923c0b8226b31f7466261",
- "size": 29753350,
+ "version": "2.1.0",
+ "file": "album-2.1.0.asar",
+ "sha256": "9350abcdfe69eac53352acca7432b77e179c2956787151e732cfe39c4953692b",
+ "size": 29766535,
  "electron": 45,
- "notes": "Icon Cull: folders of the day along the bottom (Home, Groom, Family, Function, Group, Couple, Cake cutting and more), each with its own Duplicates and Similar photos"
+ "notes": "Album has a new way: Option (drag over photos to make stacks, choose how many go on a leaf). Culling opens in Icon Cull"
 }
