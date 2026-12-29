@@ -1,8 +1,8 @@
 {
- "version": "0.8.1",
- "file": "album-0.8.1.asar",
- "sha256": "79805eabe46af4dd9b015a9e9761d5906b6462e20396d3b4822d0e9dfc20e5e8",
- "size": 29588792,
+ "version": "0.9.0",
+ "file": "album-0.9.0.asar",
+ "sha256": "ff2b3a89362370991cf8e2251a070dca0a3f95796892f3a87b9c85e991764300",
+ "size": 29597957,
  "electron": 45,
- "notes": "Culling: the closed eyes group is now called Eyes closed or sideways."
+ "notes": "Smart Cull with Selected and Rejected sides, Duplicates and Similar photos sliders; Auto Build shows both ways together; Cancel keeps the photos read so far"
 }
