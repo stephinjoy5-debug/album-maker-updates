@@ -1,8 +1,8 @@
 {
- "version": "0.5.0",
- "file": "album-0.5.0.asar",
- "sha256": "c134f9292266bf7fe59f6f7b568a9efb424db24ef07252ce2538b67eb0121bcd",
- "size": 24974399,
+ "version": "0.6.0",
+ "file": "album-0.6.0.asar",
+ "sha256": "7a29b1618e26fc97a727cafaab2cae950e2e2a44247b0c0f0b50449384220d32",
+ "size": 29583675,
  "electron": 45,
- "notes": "Album: a timeline of waiting photos. Click between two photos and the ones before it go on a leaf. A photo you take off a leaf comes back to the timeline.\nCulling: Auto Cull finds blurry photos, closed eyes and duplicates, and picks the best ones. Compare similar shots side by side, face close-ups, zoom, colour labels, undo and RAW files."
+ "notes": "Auto Build: choose how many photos go on a leaf separately for single, couple, group and other photos. The app sees which is which. Right-click a photo in the list to correct it. The photo list can show only singles, couples or groups."
 }
