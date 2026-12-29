@@ -1,8 +1,8 @@
 {
- "version": "2.4.0",
- "file": "album-2.4.0.asar",
- "sha256": "effa8573ec79cbc30fddb8a5a662d8a07dceaac7948c0a4b94854fec1d067998",
- "size": 29771462,
+ "version": "2.5.0",
+ "file": "album-2.5.0.asar",
+ "sha256": "9fc3155a8b48546c4cdb1cb5ad9870d581c6c26506c8cb9152661a57ad621293",
+ "size": 29777888,
  "electron": 45,
- "notes": "Option: the leaves appear on the right as soon as you choose a number"
+ "notes": "Option: select photos and press Enter, they go on one leaf. Zoom for photos and leaves"
 }
