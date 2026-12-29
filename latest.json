@@ -1,8 +1,8 @@
 {
- "version": "0.10.0",
- "file": "album-0.10.0.asar",
- "sha256": "93f7c592bd8a31a6a01d4b99d61d715288e123207c8b5e6b3e8c407cbef196ea",
- "size": 29609987,
+ "version": "0.10.1",
+ "file": "album-0.10.1.asar",
+ "sha256": "4562da5a586b0257e3c891d0baf55e63d84a0caa18b625a0a30e54145b30ed64",
+ "size": 29614204,
  "electron": 45,
- "notes": "Best Cull: all photos on the left (red = rejected), a large Preview on the right, pick the one to keep"
+ "notes": "One click on a small similar photo selects it (green). Drag the line between the two sides, change photo size, fold the options panel"
 }
