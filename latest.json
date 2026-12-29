@@ -1,8 +1,8 @@
 {
- "version": "0.9.3",
- "file": "album-0.9.3.asar",
- "sha256": "ef89487cf14f8556d8093a4ee62420c6a6283fd7e567567816207c01206128cf",
- "size": 29602390,
+ "version": "0.9.4",
+ "file": "album-0.9.4.asar",
+ "sha256": "4e99cf26bafc7068a073009b225c62d45468cc98f19c3f6ae24cbd07044b9e8e",
+ "size": 29603559,
  "electron": 45,
- "notes": "Similar photos shown small under the main one, click to make it the main; loading shown in percent"
+ "notes": "Culling opens in Smart Cull with both sliders at 50%; choosing another main photo keeps the stack in its place"
 }
