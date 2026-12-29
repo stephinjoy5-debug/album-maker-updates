@@ -1,8 +1,8 @@
 {
- "version": "0.4.0",
- "file": "album-0.4.0.asar",
- "sha256": "0541ac333632a86af66273595f970bb34da32773761c3dcafc25bf4babb7be40",
- "size": 17058107,
+ "version": "0.4.1",
+ "file": "album-0.4.1.asar",
+ "sha256": "7317d31fa17eae2409e6f52a1376941d08f72e520a166208709623d72f8061b5",
+ "size": 17058418,
  "electron": 45,
- "notes": "Culling and Album on the start screen. Manual albums. Slider for photos on each leaf."
+ "notes": "The version number is shown above the Update button."
 }
