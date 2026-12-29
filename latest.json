@@ -1,8 +1,8 @@
 {
- "version": "0.9.2",
- "file": "album-0.9.2.asar",
- "sha256": "d75267adc288df665eef2ab03ca895ed65dfa0e8f24cd1055e670c4db4ab26e5",
- "size": 29600776,
+ "version": "0.9.3",
+ "file": "album-0.9.3.asar",
+ "sha256": "ef89487cf14f8556d8093a4ee62420c6a6283fd7e567567816207c01206128cf",
+ "size": 29602390,
  "electron": 45,
- "notes": "Every rejected duplicate has its match on the Selected side, a full-length shot always stays, right-click to Reject or Unreject"
+ "notes": "Similar photos shown small under the main one, click to make it the main; loading shown in percent"
 }
