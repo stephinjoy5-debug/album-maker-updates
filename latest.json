@@ -1,8 +1,8 @@
 {
- "version": "2.7.0",
- "file": "album-2.7.0.asar",
- "sha256": "6f2ee870134ca143927b8db24667a3485eb8846d94a2246b79fafc9399f3c38a",
- "size": 29781857,
+ "version": "2.8.0",
+ "file": "album-2.8.0.asar",
+ "sha256": "ca81856dafa8ad9f13281c24d4cd0421be4159800d98d7d0bfb9ab0fda4f0f10",
+ "size": 29804681,
  "electron": 45,
- "notes": "Option: Undo and Reset buttons"
+ "notes": "Icon Cull: one panel with all photos, similar ones in one stack, other people kept apart by their faces. Drag photos onto a stack or off it. Sample: your test photos open with one click."
 }
